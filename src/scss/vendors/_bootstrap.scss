@@ -1,0 +1,35 @@
+// Bootstrap
+// Bootstrap imports
+
+// Import Bootstrap's functions first (required for variables)
+@import "bootstrap/scss/functions";
+
+// Import custom variables before Bootstrap's variables
+// This allows overriding Bootstrap defaults
+@import "../abstracts/variables";
+
+// Import Bootstrap's variables (will use our overrides)
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+
+// Import Bootstrap's root and reboot
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+
+// Import Bootstrap's type
+@import "bootstrap/scss/type";
+
+// Import Bootstrap components as needed
+
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/forms";
+// @import "bootstrap/scss/nav";
+// @import "bootstrap/scss/navbar";
+// etc.
+
+// Import Bootstrap utilities (map and API)
+@import "bootstrap/scss/utilities";
+@import "bootstrap/scss/utilities/api";
